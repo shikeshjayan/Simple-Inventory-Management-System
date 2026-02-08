@@ -1,0 +1,4 @@
+node_modules/
+products.json
+package-lock.json
+npm-debug.log*
